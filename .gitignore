@@ -1,0 +1,33 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Node & Remotion build/cache artifacts
+node_modules/
+studio/node_modules/
+studio/.remotion/
+studio/dist/
+studio/build/
+
+# Scratch intermediates & temporary renders
+tmp/
+out/*_work_*/
+
+# Large media footage & rendered videos (keep folder .gitkeep placeholders)
+raw-footage/*
+!raw-footage/.gitkeep
+music/*
+!music/.gitkeep
+out/*
+!out/.gitkeep
+studio/public/*.mp4
+studio/public/*.mov
+studio/public/*.mkv
+studio/public/*.avi

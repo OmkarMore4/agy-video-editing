@@ -1,0 +1,3 @@
+# Local speech-to-text dependencies (pinned for Python 3.14 compatibility)
+faster-whisper==1.2.1
+av==18.1.1
