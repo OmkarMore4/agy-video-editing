@@ -27,7 +27,10 @@ music/*
 !music/.gitkeep
 out/*
 !out/.gitkeep
-studio/public/*.mp4
-studio/public/*.mov
-studio/public/*.mkv
-studio/public/*.avi
+studio/public/**/*.mp4
+studio/public/**/*.mov
+studio/public/**/*.mkv
+studio/public/**/*.avi
+studio/public/**/*.webm
+studio/public/**/*_score.wav
+studio/public/**/alpha_*
